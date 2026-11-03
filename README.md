@@ -8,6 +8,7 @@ My work spans AI governance evaluation, evidence-grounded document automation, a
 
 ## Selected work
 
+- **[Multilanguage Document Processing](https://github.com/abh1nitsen/multilanguage-document-processing):** local-first circular processing with OCR, evidence-grounded extraction, human review, SQLite persistence, optional English translation, and advisory LLM checks. Development checks use real Hindi and Kannada circulars; language quality and production readiness remain under evaluation.
 - **[Evidence Ledger](https://github.com/abh1nitsen/evidence-ledger):** document intelligence for invoice intake, combining structured extraction with source evidence, arithmetic validation, conservative review decisions, resumable checkpoints, and reproducible evaluation.
 - **AI governance evaluation suite:** three complementary frameworks for measuring model and retrieval risk:
   - **[LLM Safety & Evaluation Framework](https://github.com/abh1nitsen/llm-safety-framework):** PII, toxicity, hallucination, bias, and prompt-injection evaluation with structured governance reports.
