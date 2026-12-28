@@ -4,6 +4,8 @@
 
 ![AI Governance](https://img.shields.io/badge/AI%20Governance-1F6FEB?style=for-the-badge) ![Document Intelligence](https://img.shields.io/badge/Document%20Intelligence-0E7490?style=for-the-badge) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-6D28D9?style=for-the-badge) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge)
 
+[Selected work](#selected-work) · [How I build](#how-i-build) · [About me](#about-me)
+
 Thank you for taking the time to drop in.
 
 I build auditable AI systems for the awkward stretch between “the model works” and “we can responsibly ship this.”
